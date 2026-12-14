@@ -31,7 +31,7 @@ del Grado en Ingeniería Aeroespacial (UCLM).
 
 | Extra | Título | Descripción | Enlace |
 |---|---|---|---|
-| **Extra de cierre** | Más allá del temario | NumPy, Pandas, Matplotlib e IA agéntica a partir de las notas anonimizadas de las PP (60 min) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DavidMunozValero/informatica-gia-practicas/blob/main/extras/mas_alla_del_temario.ipynb) |
+| **Extra de cierre** | Más allá del temario | Análisis de las Pruebas de Progreso con NumPy, Pandas y Matplotlib (60 min) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DavidMunozValero/informatica-gia-practicas/blob/main/extras/mas_alla_del_temario.ipynb) |
 
 ---
 
